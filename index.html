@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kopi Senja — kopi pilihan, suasana nyaman, dan cerita yang berkesan.">
+  <title>Kopi Senja — Coffee & Good Stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">☕  Buka setiap hari · 07.00–21.00 WIB  <span>Temukan momen terbaikmu di Kopi Senja</span></div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-icon">✳</span><span>KOPI<span>SENJA.</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#menu">Menu</a><a href="#reviews">Ulasan</a><a href="#contact" class="nav-order">Pesan Sekarang ↗</a>
+    </nav>
+  </header>
+ 
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="pill"><span></span> YOUR DAILY COFFEE SPOT</div>
+        <h1>Lebih dari kopi.<br><em>Ini tentang cerita.</em></h1>
+        <p>Racikan kopi pilihan Nusantara, suasana hangat, dan tempat untuk menikmati jeda di tengah kesibukanmu.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#menu">Jelajahi Menu <b>↗</b></a><a class="text-link" href="#about">Kenali Kopi Senja <span>→</span></a></div>
+        <div class="hero-stats"><div><strong>100%</strong><small>Biji pilihan</small></div><i></i><div><strong>Fresh</strong><small>Setiap seduhan</small></div><i></i><div><strong>Daily</strong><small>Teman harimu</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-backdrop"></div><div class="visual-ring"></div>
+        <div class="hero-cup"><div class="cup-rim"></div><div class="cup-body">KS</div><div class="cup-handle"></div></div>
+        <div class="steam steam-one"></div><div class="steam steam-two"></div>
+        <div class="floating-card"><span>✦</span><div><b>Made with love</b><small>Untuk setiap momen</small></div></div>
+        <div class="vertical-note">SLOW MOMENTS · GOOD COFFEE</div>
+      </div>
+    </section>
+ 
+    <section class="benefits" id="about">
+      <div class="benefit"><span class="benefit-icon">✧</span><div><b>Biji Kopi Nusantara</b><small>Dipilih dari sumber berkualitas.</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♨</span><div><b>Diracik Fresh</b><small>Dibuat saat kamu memesan.</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♡</span><div><b>Suasana Hangat</b><small>Tempat nyaman untuk bercerita.</small></div></div>
+    </section>
+ 
+    <section class="menu-section section" id="menu">
+      <div class="section-top"><div><div class="eyebrow">A LITTLE CUP OF HAPPINESS</div><h2>Menu <em>Favorit.</em></h2></div><p>Temukan rasa yang cocok untuk menemani aktivitas dan waktu santaimu.</p></div>
+      <div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="coffee">Coffee</button><button class="filter" data-filter="food">Pastry</button></div>
+      <div class="menu-grid" id="menu-grid">
+        <article class="menu-card" data-category="coffee"><div class="menu-art art-one"><span class="menu-emoji">🥤</span><label>BEST SELLER</label></div><div class="menu-info"><div><h3>Kopi Susu Gula Aren</h3><p>Espresso, susu segar, gula aren.</p></div><strong>Rp22.000</strong></div><button class="add-order" data-product="Kopi Susu Gula Aren">Pesan menu <span>↗</span></button></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-art art-two"><span class="menu-emoji">☕</span><label>CLASSIC</label></div><div class="menu-info"><div><h3>Americano</h3><p>Karakter kopi bold dan clean.</p></div><strong>Rp18.000</strong></div><button class="add-order" data-product="Americano">Pesan menu <span>↗</span></button></article>
+        <article class="menu-card" data-category="food"><div class="menu-art art-three"><span class="menu-emoji">🥐</span><label>FRESH DAILY</label></div><div class="menu-info"><div><h3>Croissant Mentega</h3><p>Renyah di luar, lembut di dalam.</p></div><strong>Rp25.000</strong></div><button class="add-order" data-product="Croissant Mentega">Pesan menu <span>↗</span></button></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-art art-four"><span class="menu-emoji">🧋</span><label>SIGNATURE</label></div><div class="menu-info"><div><h3>Caramel Latte</h3><p>Espresso, susu, sentuhan karamel.</p></div><strong>Rp24.000</strong></div><button class="add-order" data-product="Caramel Latte">Pesan menu <span>↗</span></button></article>
+      </div>
+      <p class="menu-note">*Harga dan ketersediaan menu dapat disesuaikan oleh pemilik kedai.</p>
+    </section>
+ 
+    <section class="story">
+      <div class="story-art"><div class="story-circle"><span>☕</span><small>TAKE A BREAK<br>ENJOY THE MOMENT</small></div><span class="story-spark">✳</span></div>
+      <div class="story-copy"><div class="eyebrow">THE STORY BEHIND THE CUP</div><h2>Setiap tegukan<br>punya <em>cerita.</em></h2><p>Kopi Senja hadir sebagai tempat sederhana untuk berhenti sejenak. Kami percaya secangkir kopi yang baik bisa menjadi awal percakapan, ide baru, dan kenangan kecil yang berarti.</p><a class="btn btn-outline" href="#contact">Temukan Kami ↗</a></div>
+    </section>
+ 
+    <section class="review-section section" id="reviews"><div class="eyebrow">KATA MEREKA</div><h2>Cerita dari pelanggan.</h2><div class="review-grid"><blockquote><div class="stars">★★★★★</div><p>“Tempat yang pas buat istirahat sebentar. Kopi susunya jadi favorit!”</p><cite>— Pelanggan Kopi Senja</cite></blockquote><blockquote><div class="stars">★★★★★</div><p>“Rasa kopinya nyaman, cocok jadi teman mengerjakan tugas.”</p><cite>— Pelanggan Kopi Senja</cite></blockquote><blockquote><div class="stars">★★★★★</div><p>“Croissant-nya enak dan suasananya bikin betah.”</p><cite>— Pelanggan Kopi Senja</cite></blockquote></div><p class="review-note">Contoh ulasan untuk desain. Ganti dengan ulasan pelanggan asli sebelum dipublikasikan.</p></section>
+ 
+    <section class="contact" id="contact"><div><div class="eyebrow">LET'S MEET AT KOPI SENJA</div><h2>Waktunya menikmati<br><em>momenmu.</em></h2><p>Datang langsung atau hubungi kami untuk bertanya tentang menu dan pemesanan.</p></div><div class="contact-box"><div><small>ALAMAT</small><b>Jl. Melati No. 12, Jakarta</b></div><div><small>JAM OPERASIONAL</small><b>Setiap hari · 07.00–21.00 WIB</b></div><a class="btn btn-light" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">Chat WhatsApp ↗</a><small class="replace-note">Ganti nomor contoh pada tautan WhatsApp dengan nomor bisnismu.</small></div></section>
+  </main>
+ 
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-icon">✳</span><span>KOPI<span>SENJA.</span></span></a><p>Lebih dari kopi. Ini tentang cerita.</p><small>© <span id="year"></span> Kopi Senja. All rights reserved.</small></footer>
+  <button class="to-top" id="to-top" aria-label="Kembali ke atas">↑</button>
+</body>
+</html>
